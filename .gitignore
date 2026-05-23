@@ -1,22 +1,77 @@
-# Virtual env
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# ── Virtual environments ──
 .venv/
 venv/
+env/
+ENV/
 
-# Python cache
-__pycache__/
-*.pyc
-.pytest_cache/
-
-# Jupyter
+# ── Jupyter ──
 .ipynb_checkpoints/
+*.ipynb_checkpoints
 
-# Data & models
-data/
+# ── Data — jangan di-commit (bisa besar & sensitif) ──
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.xlsx
+*.xls
+
+# ── Model artifacts — file besar, pakai Git LFS atau exclude ──
 models/
+*.pkl
+*.joblib
+*.ubj
+*.h5
+*.pt
+*.pth
+*.onnx
 
-# OS
+# ── Output & reports ──
+output/
+reports/figures/
+*.png
+*.jpg
+*.jpeg
+
+# ── Optuna ──
+optuna_studies/
+
+# ── Environment variables ──
+.env
+.env.*
+!.env.example
+
+# ── IDE ──
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── OS ──
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Streamlit
+# ── pytest ──
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Docker ──
+*.log
+
+# ── Streamlit ──
 .streamlit/secrets.toml
